@@ -422,6 +422,7 @@ export default {
     basedClassic: `Basierend auf dem Thema Klassisch`,
     basedGrace: `Basierend auf dem Thema Grace`,
     basedSimple: `Basierend auf dem Thema Schlicht`,
+    basedBugshare: `Basierend auf dem Thema Karten`,
     newTitle: `Neues eigenes CSS`,
     newDescription: `Gib einen Schemanamen ein und wähle eine Ausgangsvorlage`,
     schemeName: `Schemaname`,

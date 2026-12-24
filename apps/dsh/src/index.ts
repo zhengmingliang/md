@@ -94,7 +94,7 @@ const renderTool: ToolDefinitionShape = {
       },
       theme: {
         type: `string`,
-        description: `Theme name, for example default, grace or simple. Omit for "default".`,
+        description: `Theme name, for example default, grace, simple or bugshare. Omit for "default".`,
       },
       primaryColor: {
         type: `string`,

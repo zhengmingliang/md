@@ -208,6 +208,7 @@ export default {
       default: { label: `Классическая`, desc: `` },
       grace: { label: `Grace`, desc: `{'@'}brzhang` },
       simple: { label: `Простая`, desc: `{'@'}okooo5km` },
+      bugshare: { label: `Карточки`, desc: `` },
     },
     fontFamily: {
       sansSerif: { label: `Гротеск`, desc: `Font123Abc` },

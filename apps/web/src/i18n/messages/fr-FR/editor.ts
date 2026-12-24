@@ -422,6 +422,7 @@ export default {
     basedClassic: `Basé sur le thème Classique`,
     basedGrace: `Basé sur le thème Grâce`,
     basedSimple: `Basé sur le thème Simple`,
+    basedBugshare: `Basé sur le thème Carte`,
     newTitle: `Nouveau CSS personnalisé`,
     newDescription: `Saisis un nom de schéma et choisis un modèle de départ`,
     schemeName: `Nom du schéma`,

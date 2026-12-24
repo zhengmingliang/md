@@ -22,28 +22,28 @@ pnpm install
 
 Convert Markdown text to styled HTML using the full doocs/md rendering pipeline.
 
-| Parameter              | Type                               | Default     | Description                                            |
-| ---------------------- | ---------------------------------- | ----------- | ------------------------------------------------------ |
-| `markdown`             | `string`                           | —           | Markdown source text                                   |
-| `theme`                | `"default" \| "grace" \| "simple"` | `"default"` | Visual theme (经典 / 优雅 / 简洁)                      |
-| `primaryColor`         | `string (hex)`                     | `"#0F4C81"` | Primary accent color (see `list_colors`)               |
-| `fontFamily`           | `string`                           | 无衬线预设  | Font family stack (see `list_fonts`)                   |
-| `fontSize`             | `string (px)`                      | `"16px"`    | Base font size (see `list_font_sizes`)                 |
-| `lineHeight`           | `string (unitless)`                | `"1.75"`    | Body line height (see `list_spacing_options`)          |
-| `blockSpacing`         | `string (unitless)`                | `"1"`       | Multiplier for block margins (`list_spacing_options`)  |
-| `linkColor`            | `string`                           | `"#576b95"` | Link color (see `list_color_options`)                  |
-| `blockquoteBackground` | `string`                           | `"default"` | Blockquote background (see `list_color_options`)       |
-| `legend`               | `string`                           | `"alt"`     | Image caption format (see `list_legend_formats`)       |
-| `isMacCodeBlock`       | `boolean`                          | `false`     | Render code blocks with a macOS-style title bar        |
-| `isShowLineNumber`     | `boolean`                          | `false`     | Show line numbers in code blocks                       |
-| `citeStatus`           | `boolean`                          | `false`     | Convert links to footnote-style citations              |
-| `countStatus`          | `boolean`                          | `false`     | Prepend a reading-time estimate                        |
-| `themeMode`            | `"light" \| "dark"`                | `"light"`   | Color mode for diagram extensions                      |
-| `isUseIndent`          | `boolean`                          | `false`     | Indent paragraph first lines                           |
-| `isUseJustify`         | `boolean`                          | `false`     | Justify paragraph text                                 |
-| `headingStyles`        | `object`                           | `{}`        | Per-level heading styles (see `list_heading_styles`)   |
-| `codeBlockTheme`       | preset URL                         | GitHub 主题 | highlight.js preset from `list_code_block_themes` only |
-| `customCSS`            | `string`                           | `""`        | Additional custom CSS (highest priority)               |
+| Parameter              | Type                                             | Default     | Description                                            |
+| ---------------------- | ------------------------------------------------ | ----------- | ------------------------------------------------------ |
+| `markdown`             | `string`                                         | —           | Markdown source text                                   |
+| `theme`                | `"default" \| "grace" \| "simple" \| "bugshare"` | `"default"` | Visual theme (经典 / 优雅 / 简洁 / 卡片)               |
+| `primaryColor`         | `string (hex)`                                   | `"#0F4C81"` | Primary accent color (see `list_colors`)               |
+| `fontFamily`           | `string`                                         | 无衬线预设  | Font family stack (see `list_fonts`)                   |
+| `fontSize`             | `string (px)`                                    | `"16px"`    | Base font size (see `list_font_sizes`)                 |
+| `lineHeight`           | `string (unitless)`                              | `"1.75"`    | Body line height (see `list_spacing_options`)          |
+| `blockSpacing`         | `string (unitless)`                              | `"1"`       | Multiplier for block margins (`list_spacing_options`)  |
+| `linkColor`            | `string`                                         | `"#576b95"` | Link color (see `list_color_options`)                  |
+| `blockquoteBackground` | `string`                                         | `"default"` | Blockquote background (see `list_color_options`)       |
+| `legend`               | `string`                                         | `"alt"`     | Image caption format (see `list_legend_formats`)       |
+| `isMacCodeBlock`       | `boolean`                                        | `false`     | Render code blocks with a macOS-style title bar        |
+| `isShowLineNumber`     | `boolean`                                        | `false`     | Show line numbers in code blocks                       |
+| `citeStatus`           | `boolean`                                        | `false`     | Convert links to footnote-style citations              |
+| `countStatus`          | `boolean`                                        | `false`     | Prepend a reading-time estimate                        |
+| `themeMode`            | `"light" \| "dark"`                              | `"light"`   | Color mode for diagram extensions                      |
+| `isUseIndent`          | `boolean`                                        | `false`     | Indent paragraph first lines                           |
+| `isUseJustify`         | `boolean`                                        | `false`     | Justify paragraph text                                 |
+| `headingStyles`        | `object`                                         | `{}`        | Per-level heading styles (see `list_heading_styles`)   |
+| `codeBlockTheme`       | preset URL                                       | GitHub 主题 | highlight.js preset from `list_code_block_themes` only |
+| `customCSS`            | `string`                                         | `""`        | Additional custom CSS (highest priority)               |
 
 Returns `{ html, frontMatter, readingTime: { words, minutes } }`.
 

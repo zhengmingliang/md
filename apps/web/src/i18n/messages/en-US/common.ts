@@ -208,6 +208,7 @@ export default {
       default: { label: `Classic`, desc: `` },
       grace: { label: `Grace`, desc: `{'@'}brzhang` },
       simple: { label: `Simple`, desc: `{'@'}okooo5km` },
+      bugshare: { label: `Card`, desc: `` },
     },
     fontFamily: {
       sansSerif: { label: `Sans`, desc: `Font123Abc` },

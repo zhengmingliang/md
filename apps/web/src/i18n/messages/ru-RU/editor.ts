@@ -422,6 +422,7 @@ export default {
     basedClassic: `На основе темы «Классическая»`,
     basedGrace: `На основе темы Grace`,
     basedSimple: `На основе темы «Простая»`,
+    basedBugshare: `На основе темы «Карточки»`,
     newTitle: `Новый пользовательский CSS`,
     newDescription: `Введите название схемы и выберите начальный шаблон`,
     schemeName: `Название схемы`,

@@ -422,6 +422,7 @@ export default {
     basedClassic: `Based on Classic theme`,
     basedGrace: `Based on Grace theme`,
     basedSimple: `Based on Simple theme`,
+    basedBugshare: `Based on Card theme`,
     newTitle: `New custom CSS`,
     newDescription: `Enter a scheme name and choose an initial template`,
     schemeName: `Scheme name`,

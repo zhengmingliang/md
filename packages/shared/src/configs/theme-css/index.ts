@@ -2,6 +2,7 @@
 
 import type { MarketplaceThemeKey } from '../../types/marketplace'
 import baseCSS from './base.css?raw'
+import bugshareCSS from './bugshare.css?raw'
 import defaultCSS from './default.css?raw'
 import graceCSS from './grace.css?raw'
 import simpleCSS from './simple.css?raw'
@@ -12,6 +13,7 @@ export const themeMap = {
   default: defaultCSS,
   grace: graceCSS,
   simple: simpleCSS,
+  bugshare: bugshareCSS,
 } as const
 
 export type BuiltinThemeName = keyof typeof themeMap

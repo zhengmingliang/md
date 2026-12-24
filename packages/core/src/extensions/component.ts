@@ -2,6 +2,7 @@ import type { ComponentRegistry, CustomComponentDef } from '@md/shared/types'
 import type { MarkedExtension } from 'marked'
 import { escapeHtml, unescapeHtml } from '../utils/basicHelpers'
 import { blockScanLimit, indexOfWithin } from '../utils/scan'
+import { BUGSHARE_COMPONENT_RENDERERS, BUGSHARE_COMPONENTS } from './bugshare-components'
 
 // Built-in components
 
@@ -138,6 +139,7 @@ export const BUILT_IN_COMPONENTS: CustomComponentDef[] = [
     ],
     example: `<Emoji id="liulei" alt="流泪" />`,
   },
+  ...BUGSHARE_COMPONENTS,
 ]
 
 /** Names reserved for system inline components; not parsed as block tags. */
@@ -264,6 +266,7 @@ function renderInfoGrid(props: Record<string, string>): string {
 const SPECIAL_RENDERERS: Record<string, (props: Record<string, string>) => string> = {
   TableBlock: renderTableBlock,
   InfoGrid: renderInfoGrid,
+  ...BUGSHARE_COMPONENT_RENDERERS,
 }
 
 // TipBlock type colors

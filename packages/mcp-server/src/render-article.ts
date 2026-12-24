@@ -61,6 +61,7 @@ const themeMap: Record<string, string> = {
   default: loadCSSFile(`default.css`),
   grace: loadCSSFile(`grace.css`),
   simple: loadCSSFile(`simple.css`),
+  bugshare: loadCSSFile(`bugshare.css`),
 }
 
 const hljsCssCache = new Map<string, string>()

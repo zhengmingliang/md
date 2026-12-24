@@ -1,0 +1,212 @@
+/**
+ * MD BugShare theme — tech-editorial card layout with a warm coral accent.
+ * Pairs with the BugShare built-in components (Hero, Chapter, FeatureCard, ...).
+ * Uses literal colors because processCSS only resolves var() and simple calc() for WeChat.
+ */
+
+/* ==================== Base ==================== */
+section.container {
+  background: #fff;
+  color: #334155;
+  font-size: 16px;
+}
+
+/* ==================== Headings ==================== */
+h1 {
+  display: block;
+  padding: 0;
+  margin: calc(1.5em * var(--md-block-spacing)) 0 calc(0.75em * var(--md-block-spacing));
+  border: none;
+  color: #111827;
+  font-size: calc(var(--md-font-size) * 1.5);
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: -0.3px;
+  text-align: left;
+}
+
+h2 {
+  display: flex;
+  align-items: center;
+  margin: calc(2em * var(--md-block-spacing)) 0 calc(1em * var(--md-block-spacing));
+  padding: 0;
+  background: none;
+  color: #111827;
+  font-size: calc(var(--md-font-size) * 1.5);
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: -0.3px;
+  text-align: left;
+}
+
+h3 {
+  display: flex;
+  align-items: center;
+  margin: calc(2em * var(--md-block-spacing)) 0 calc(1em * var(--md-block-spacing));
+  padding: 0;
+  border: none;
+  color: #111827;
+  font-size: calc(var(--md-font-size) * 1.25);
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: -0.3px;
+}
+
+h4,
+h5,
+h6 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: calc(1.5em * var(--md-block-spacing)) 0 calc(0.75em * var(--md-block-spacing));
+  color: #111827;
+  font-size: calc(var(--md-font-size) * 1.1);
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+/* ==================== Paragraphs & inline ==================== */
+p {
+  margin: 0 0 calc(1.5em * var(--md-block-spacing));
+  color: rgb(51, 65, 85);
+  font-size: var(--md-font-size);
+  line-height: 1.85;
+  letter-spacing: 0;
+  text-align: justify;
+  overflow-wrap: break-word;
+  word-break: break-all;
+}
+
+strong {
+  color: var(--md-primary-color);
+  font-weight: 700;
+}
+
+a {
+  color: var(--md-link-color);
+}
+
+.codespan {
+  background: #f0f0f5;
+  color: #e83e8c;
+  border: none;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 13px;
+  font-family: SF Mono, Consolas, monospace;
+}
+
+.markup-highlight {
+  background-color: transparent;
+  background: linear-gradient(120deg, rgba(231, 76, 60, 0.1) 0%, rgba(231, 76, 60, 0.16) 100%);
+  color: var(--md-primary-color);
+  padding: 0 6px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+/* ==================== Blockquote ==================== */
+blockquote {
+  margin: 14px 0;
+  padding: 16px;
+  border-left: 3px solid var(--md-primary-color);
+  border-radius: 0;
+  background: transparent;
+  color: rgb(85, 85, 85);
+  font-size: var(--md-font-size);
+  line-height: 1.8;
+}
+
+blockquote > p {
+  margin: 0;
+  color: rgb(85, 85, 85);
+  line-height: 1.8;
+  text-align: left;
+}
+
+/* ==================== Lists ==================== */
+ul,
+ol {
+  margin: 0 0 calc(1.5em * var(--md-block-spacing));
+  padding-left: 1.5em;
+  color: rgb(51, 65, 85);
+}
+
+li {
+  margin: 0.3em 0;
+  color: rgb(51, 65, 85);
+  font-size: var(--md-font-size);
+  line-height: 1.85;
+}
+
+/* ==================== Images ==================== */
+figure {
+  margin: 24px 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 6px;
+}
+
+figcaption,
+.md-figcaption {
+  color: #888;
+  font-size: 11px;
+}
+
+/* ==================== Code blocks ==================== */
+pre.code__pre,
+.hljs.code__pre {
+  position: relative;
+  margin: 24px 0;
+  padding: 0 !important;
+  border-radius: 8px;
+  background: rgb(30, 30, 46);
+  color: rgb(205, 214, 244);
+  font-size: 12.5px;
+  line-height: 1.6;
+  font-family: SFMono-Regular, Consolas, Monaco, monospace;
+}
+
+pre.code__pre .mac-sign {
+  display: none !important;
+}
+
+pre.code__pre > code,
+.hljs.code__pre > code {
+  display: block;
+  padding: 14px 16px;
+  background: none;
+  color: inherit;
+  white-space: pre;
+}
+
+/* ==================== Horizontal rules & tables ==================== */
+hr {
+  margin: 36px 0 24px;
+  border: none;
+  border-top: 1px solid rgb(229, 231, 235);
+  height: 0;
+  transform: none;
+}
+
+table {
+  font-size: 14px;
+}
+
+th {
+  background: rgb(248, 250, 252);
+  color: rgb(51, 65, 85);
+  border: 1px solid rgb(229, 231, 235);
+  padding: 8px 12px;
+}
+
+td {
+  color: rgb(51, 65, 85);
+  border: 1px solid rgb(229, 231, 235);
+  padding: 8px 12px;
+}

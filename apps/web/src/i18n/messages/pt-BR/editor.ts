@@ -422,6 +422,7 @@ export default {
     basedClassic: `Baseado no tema Clássico`,
     basedGrace: `Baseado no tema Grace`,
     basedSimple: `Baseado no tema Simples`,
+    basedBugshare: `Baseado no tema Cartão`,
     newTitle: `Novo CSS personalizado`,
     newDescription: `Digite um nome de esquema e escolha um modelo inicial`,
     schemeName: `Nome do esquema`,
