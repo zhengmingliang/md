@@ -129,6 +129,7 @@ declare global {
   const refThrottled: typeof import('@vueuse/shared').refThrottled
   const refWithControl: typeof import('@vueuse/shared').refWithControl
   const resolveComponent: typeof import('vue').resolveComponent
+  const resolveCurrentPostId: typeof import('./src/stores/post-current').resolveCurrentPostId
   const resolveEndpointUrl: typeof import('./src/composables/useAIFetch').resolveEndpointUrl
   const scene: typeof import('./src/stores/aiVideo').scene
   const setActivePinia: typeof import('pinia').setActivePinia
